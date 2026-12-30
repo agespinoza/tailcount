@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Tailcount</title>
+    <meta
+      name="description"
+      content="A data pipeline that accounts for every row: used, corrected or set aside, and why."
+    />
+    <link rel="icon" href="logo.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header>
+      <a class="brand" href="./"><img src="logo.svg" alt="" width="40" height="40" /><strong>Tailcount</strong></a>
+      <a class="portfolio" href="https://agespinoza.com/" data-text="portfolio"></a>
+      <select id="language" data-label="language"></select>
+    </header>
+
+    <main>
+      <h1 data-text="title"></h1>
+      <p class="intro" data-text="intro"></p>
+
+      <section>
+        <h2 data-text="whyTitle"></h2>
+        <p class="note" data-text="whyText"></p>
+        <div id="why" class="wide"></div>
+        <p class="note" id="why-note"></p>
+      </section>
+
+      <section>
+        <h2 data-text="rowsTitle"></h2>
+        <p class="note" id="rows-text"></p>
+        <div id="bar" aria-hidden="true"></div>
+        <ul id="totals"></ul>
+        <div class="columns">
+          <div id="groups"></div>
+          <div id="examples" aria-live="polite"></div>
+        </div>
+      </section>
+
+      <section>
+        <h2 data-text="damageTitle"></h2>
+        <p class="note" data-text="damageText"></p>
+        <div id="damage"></div>
+        <div id="stopped" aria-live="polite"></div>
+      </section>
+
+      <section>
+        <h2 data-text="answersTitle"></h2>
+        <p class="note" data-text="answersText"></p>
+        <div id="answers" class="columns"></div>
+      </section>
+
+      <p class="note" data-text="source"></p>
+    </main>
+
+    <script type="module" src="app.js"></script>
+  </body>
+</html>

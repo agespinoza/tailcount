@@ -1,0 +1,62 @@
+[
+ {
+  "damage": "column_renamed",
+  "failures": [
+   {
+    "check": "columns",
+    "found": 1,
+    "example": "departures.outcome_type"
+   }
+  ]
+ },
+ {
+  "damage": "half_the_file",
+  "failures": [
+   {
+    "check": "size",
+    "found": 1,
+    "example": "arrivals, 86906, 173812"
+   }
+  ]
+ },
+ {
+  "damage": "new_word",
+  "failures": [
+   {
+    "check": "known_words",
+    "found": 1,
+    "example": "outcome, Adopted"
+   }
+  ]
+ },
+ {
+  "damage": "other_date_format",
+  "failures": [
+   {
+    "check": "dates",
+    "found": 15565,
+    "example": "83787, 05/13/2024 11:13:00 AM"
+   }
+  ]
+ },
+ {
+  "damage": "sent_twice",
+  "failures": [
+   {
+    "check": "set_aside",
+    "found": 6,
+    "example": "arrivals, repeated, 173851"
+   }
+  ]
+ },
+ {
+  "damage": "wrong_year",
+  "failures": [
+   {
+    "check": "set_aside",
+    "found": 6,
+    "example": "arrivals, no_departure, 18883"
+   }
+  ]
+ }
+]

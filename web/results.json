@@ -1,0 +1,1132 @@
+{
+ "rows": {
+  "arrivals": 173812,
+  "departures": 173775,
+  "adoptions": 84598,
+  "corrected": 6647,
+  "set_aside": 2485
+ },
+ "careless": {
+  "stays": 221246,
+  "adoptions": 108997,
+  "left_before_arriving": 24912
+ },
+ "careful": {
+  "stays": 172551,
+  "adoptions": 83937,
+  "left_before_arriving": 0
+ },
+ "outcomes": [
+  {
+   "animal_type": "Dog",
+   "ending": "adopted",
+   "stays": 47164
+  },
+  {
+   "animal_type": "Dog",
+   "ending": "returned",
+   "stays": 22615
+  },
+  {
+   "animal_type": "Dog",
+   "ending": "transferred",
+   "stays": 20437
+  },
+  {
+   "animal_type": "Dog",
+   "ending": "euthanized",
+   "stays": 2181
+  },
+  {
+   "animal_type": "Dog",
+   "ending": "other",
+   "stays": 1152
+  },
+  {
+   "animal_type": "Dog",
+   "ending": "died",
+   "stays": 394
+  },
+  {
+   "animal_type": "Cat",
+   "ending": "adopted",
+   "stays": 35434
+  },
+  {
+   "animal_type": "Cat",
+   "ending": "transferred",
+   "stays": 26510
+  },
+  {
+   "animal_type": "Cat",
+   "ending": "returned",
+   "stays": 2851
+  },
+  {
+   "animal_type": "Cat",
+   "ending": "euthanized",
+   "stays": 2541
+  },
+  {
+   "animal_type": "Cat",
+   "ending": "died",
+   "stays": 989
+  },
+  {
+   "animal_type": "Cat",
+   "ending": "other",
+   "stays": 478
+  }
+ ],
+ "waits": [
+  {
+   "animal_type": "Dog",
+   "age": "adult",
+   "stays": 25254,
+   "days": 12.0
+  },
+  {
+   "animal_type": "Dog",
+   "age": "old",
+   "stays": 3062,
+   "days": 22.0
+  },
+  {
+   "animal_type": "Dog",
+   "age": "young",
+   "stays": 18839,
+   "days": 6.0
+  },
+  {
+   "animal_type": "Cat",
+   "age": "adult",
+   "stays": 7908,
+   "days": 18.0
+  },
+  {
+   "animal_type": "Cat",
+   "age": "old",
+   "stays": 1619,
+   "days": 27.0
+  },
+  {
+   "animal_type": "Cat",
+   "age": "young",
+   "stays": 25903,
+   "days": 28.0
+  }
+ ],
+ "changes": [
+  {
+   "rule": "time_lost",
+   "rows": 3787,
+   "examples": [
+    {
+     "file": "departures",
+     "row": 1970,
+     "before": "2018-02-20T00:00:00-05:00",
+     "after": "2018-02-20"
+    },
+    {
+     "file": "departures",
+     "row": 101071,
+     "before": "2024-07-21T00:00:00-05:00",
+     "after": "2024-07-21"
+    },
+    {
+     "file": "departures",
+     "row": 100688,
+     "before": "2023-01-27T00:00:00-05:00",
+     "after": "2023-01-27"
+    },
+    {
+     "file": "departures",
+     "row": 363,
+     "before": "2015-11-21T00:00:00-05:00",
+     "after": "2015-11-21"
+    },
+    {
+     "file": "departures",
+     "row": 168,
+     "before": "2015-07-04T00:00:00-05:00",
+     "after": "2015-07-04"
+    }
+   ]
+  },
+  {
+   "rule": "name_is_number",
+   "rows": 2836,
+   "examples": [
+    {
+     "file": "arrivals",
+     "row": 137916,
+     "before": "A854599",
+     "after": null
+    },
+    {
+     "file": "arrivals",
+     "row": 129477,
+     "before": "A840109",
+     "after": null
+    },
+    {
+     "file": "arrivals",
+     "row": 127779,
+     "before": "A837451",
+     "after": null
+    },
+    {
+     "file": "arrivals",
+     "row": 133190,
+     "before": "A845584",
+     "after": null
+    },
+    {
+     "file": "arrivals",
+     "row": 130824,
+     "before": "A841876",
+     "after": null
+    }
+   ]
+  },
+  {
+   "rule": "born_after_leaving",
+   "rows": 33,
+   "examples": [
+    {
+     "file": "departures",
+     "row": 72342,
+     "before": "2019-11-05",
+     "after": null
+    },
+    {
+     "file": "departures",
+     "row": 95723,
+     "before": "2019-12-06",
+     "after": null
+    },
+    {
+     "file": "departures",
+     "row": 20048,
+     "before": "2014-12-12",
+     "after": null
+    },
+    {
+     "file": "departures",
+     "row": 56539,
+     "before": "2016-10-28",
+     "after": null
+    },
+    {
+     "file": "departures",
+     "row": 117705,
+     "before": "2021-12-16",
+     "after": null
+    }
+   ]
+  }
+ ],
+ "set_aside": [
+  {
+   "reason": "no_departure",
+   "rows": 1183,
+   "examples": [
+    {
+     "file": "arrivals",
+     "row": 172861,
+     "animal_id": "A927963",
+     "history": [
+      {
+       "file": "arrivals",
+       "row": 172861,
+       "datetime": "2025-04-04T13:48:00.000",
+       "what": "Owner Surrender",
+       "animal_type": "Cat",
+       "reason": "no_departure"
+      }
+     ]
+    },
+    {
+     "file": "arrivals",
+     "row": 173678,
+     "animal_id": "A929562",
+     "history": [
+      {
+       "file": "arrivals",
+       "row": 173678,
+       "datetime": "2025-05-01T00:11:00.000",
+       "what": "Public Assist",
+       "animal_type": "Dog",
+       "reason": "no_departure"
+      }
+     ]
+    },
+    {
+     "file": "arrivals",
+     "row": 173810,
+     "animal_id": "A929724",
+     "history": [
+      {
+       "file": "arrivals",
+       "row": 173810,
+       "datetime": "2025-05-04T19:43:00.000",
+       "what": "Stray",
+       "animal_type": "Other",
+       "reason": "no_departure"
+      }
+     ]
+    },
+    {
+     "file": "arrivals",
+     "row": 172021,
+     "animal_id": "A926334",
+     "history": [
+      {
+       "file": "arrivals",
+       "row": 172021,
+       "datetime": "2025-03-09T18:01:00.000",
+       "what": "Stray",
+       "animal_type": "Cat",
+       "reason": "no_departure"
+      }
+     ]
+    },
+    {
+     "file": "arrivals",
+     "row": 165570,
+     "animal_id": "A910622",
+     "history": [
+      {
+       "file": "departures",
+       "row": 165520,
+       "datetime": "2024-08-01T13:05:00",
+       "what": "Euthanasia",
+       "animal_type": "Other",
+       "reason": "no_arrival"
+      },
+      {
+       "file": "arrivals",
+       "row": 165570,
+       "datetime": "2024-08-01T19:01:00.000",
+       "what": "Wildlife",
+       "animal_type": "Other",
+       "reason": "no_departure"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "reason": "no_arrival",
+   "rows": 1138,
+   "examples": [
+    {
+     "file": "departures",
+     "row": 3492,
+     "animal_id": "A661818",
+     "history": [
+      {
+       "file": "departures",
+       "row": 3492,
+       "datetime": "2013-10-20T18:32:00",
+       "what": "Adoption",
+       "animal_type": "Cat",
+       "reason": "no_arrival"
+      }
+     ]
+    },
+    {
+     "file": "departures",
+     "row": 4713,
+     "animal_id": "A663947",
+     "history": [
+      {
+       "file": "departures",
+       "row": 4713,
+       "datetime": "2013-11-16T12:15:00",
+       "what": "Adoption",
+       "animal_type": "Cat",
+       "reason": "no_arrival"
+      }
+     ]
+    },
+    {
+     "file": "departures",
+     "row": 4497,
+     "animal_id": "A663396",
+     "history": [
+      {
+       "file": "departures",
+       "row": 4497,
+       "datetime": "2013-11-10T18:13:00",
+       "what": "Adoption",
+       "animal_type": "Cat",
+       "reason": "no_arrival"
+      }
+     ]
+    },
+    {
+     "file": "departures",
+     "row": 10361,
+     "animal_id": "A675125",
+     "history": [
+      {
+       "file": "departures",
+       "row": 10361,
+       "datetime": "2014-03-23T16:18:59",
+       "what": "Euthanasia",
+       "animal_type": "Cat",
+       "reason": "no_arrival"
+      },
+      {
+       "file": "arrivals",
+       "row": 7706,
+       "datetime": "2014-03-23T16:46:00.000",
+       "what": "Stray",
+       "animal_type": "Cat",
+       "reason": "no_departure"
+      }
+     ]
+    },
+    {
+     "file": "departures",
+     "row": 9975,
+     "animal_id": "A674638",
+     "history": [
+      {
+       "file": "departures",
+       "row": 9975,
+       "datetime": "2014-03-16T10:48:00",
+       "what": "Return to Owner",
+       "animal_type": "Dog",
+       "reason": "no_arrival"
+      },
+      {
+       "file": "arrivals",
+       "row": 7327,
+       "datetime": "2014-03-16T11:46:00.000",
+       "what": "Stray",
+       "animal_type": "Dog",
+       "reason": "no_departure"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "reason": "repeated",
+   "rows": 65,
+   "examples": [
+    {
+     "file": "arrivals",
+     "row": 149286,
+     "animal_id": "A876931",
+     "history": [
+      {
+       "file": "arrivals",
+       "row": 149285,
+       "datetime": "2023-03-22T06:14:00.000",
+       "what": "Wildlife",
+       "animal_type": "Other",
+       "reason": null
+      },
+      {
+       "file": "arrivals",
+       "row": 149286,
+       "datetime": "2023-03-22T06:14:00.000",
+       "what": "Wildlife",
+       "animal_type": "Other",
+       "reason": "repeated"
+      },
+      {
+       "file": "departures",
+       "row": 149979,
+       "datetime": "2023-03-25T16:19:00",
+       "what": "Euthanasia",
+       "animal_type": "Other",
+       "reason": null
+      },
+      {
+       "file": "departures",
+       "row": 149983,
+       "datetime": "2023-03-25T16:55:00",
+       "what": "Disposal",
+       "animal_type": "Other",
+       "reason": "left_twice"
+      }
+     ]
+    },
+    {
+     "file": "arrivals",
+     "row": 149620,
+     "animal_id": "A877714",
+     "history": [
+      {
+       "file": "arrivals",
+       "row": 149619,
+       "datetime": "2023-03-31T17:00:00.000",
+       "what": "Owner Surrender",
+       "animal_type": "Dog",
+       "reason": null
+      },
+      {
+       "file": "arrivals",
+       "row": 149620,
+       "datetime": "2023-03-31T17:00:00.000",
+       "what": "Owner Surrender",
+       "animal_type": "Dog",
+       "reason": "repeated"
+      },
+      {
+       "file": "departures",
+       "row": 150731,
+       "datetime": "2023-04-20T17:51:00",
+       "what": "Adoption",
+       "animal_type": "Dog",
+       "reason": null
+      },
+      {
+       "file": "departures",
+       "row": 151029,
+       "datetime": "2023-04-29T18:07:00",
+       "what": "Adoption",
+       "animal_type": "Dog",
+       "reason": "left_twice"
+      }
+     ]
+    },
+    {
+     "file": "departures",
+     "row": 4155,
+     "animal_id": "A660948",
+     "history": [
+      {
+       "file": "departures",
+       "row": 4154,
+       "datetime": "2013-11-03T18:16:00",
+       "what": "Adoption",
+       "animal_type": "Cat",
+       "reason": "no_arrival"
+      },
+      {
+       "file": "departures",
+       "row": 4155,
+       "datetime": "2013-11-03T18:16:00",
+       "what": "Adoption",
+       "animal_type": "Cat",
+       "reason": "repeated"
+      }
+     ]
+    },
+    {
+     "file": "arrivals",
+     "row": 13178,
+     "animal_id": "A668183",
+     "history": [
+      {
+       "file": "arrivals",
+       "row": 13177,
+       "datetime": "2014-06-27T11:34:00.000",
+       "what": "Public Assist",
+       "animal_type": "Dog",
+       "reason": null
+      },
+      {
+       "file": "arrivals",
+       "row": 13178,
+       "datetime": "2014-06-27T11:34:00.000",
+       "what": "Public Assist",
+       "animal_type": "Dog",
+       "reason": "repeated"
+      },
+      {
+       "file": "departures",
+       "row": 15897,
+       "datetime": "2014-07-06T15:57:00",
+       "what": "Return to Owner",
+       "animal_type": "Dog",
+       "reason": null
+      },
+      {
+       "file": "departures",
+       "row": 15899,
+       "datetime": "2014-07-06T15:58:00",
+       "what": "Return to Owner",
+       "animal_type": "Dog",
+       "reason": "left_twice"
+      },
+      {
+       "file": "arrivals",
+       "row": 38445,
+       "datetime": "2015-10-22T18:38:00.000",
+       "what": "Public Assist",
+       "animal_type": "Dog",
+       "reason": null
+      },
+      {
+       "file": "departures",
+       "row": 40943,
+       "datetime": "2015-11-01T16:49:00",
+       "what": "Return to Owner",
+       "animal_type": "Dog",
+       "reason": null
+      },
+      {
+       "file": "arrivals",
+       "row": 42642,
+       "datetime": "2016-01-28T13:43:00.000",
+       "what": "Public Assist",
+       "animal_type": "Dog",
+       "reason": null
+      },
+      {
+       "file": "departures",
+       "row": 44965,
+       "datetime": "2016-02-03T12:17:00",
+       "what": "Return to Owner",
+       "animal_type": "Dog",
+       "reason": null
+      },
+      {
+       "file": "arrivals",
+       "row": 47570,
+       "datetime": "2016-05-11T14:37:00.000",
+       "what": "Stray",
+       "animal_type": "Dog",
+       "reason": null
+      },
+      {
+       "file": "departures",
+       "row": 49821,
+       "datetime": "2016-05-25T09:20:00",
+       "what": "Transfer",
+       "animal_type": "Dog",
+       "reason": null
+      }
+     ]
+    },
+    {
+     "file": "arrivals",
+     "row": 136286,
+     "animal_id": "A851208",
+     "history": [
+      {
+       "file": "arrivals",
+       "row": 136285,
+       "datetime": "2022-02-08T15:36:00.000",
+       "what": "Owner Surrender",
+       "animal_type": "Dog",
+       "reason": null
+      },
+      {
+       "file": "arrivals",
+       "row": 136286,
+       "datetime": "2022-02-08T15:36:00.000",
+       "what": "Owner Surrender",
+       "animal_type": "Dog",
+       "reason": "repeated"
+      },
+      {
+       "file": "departures",
+       "row": 148137,
+       "datetime": "2023-01-15T16:33:00",
+       "what": "Adoption",
+       "animal_type": "Dog",
+       "reason": null
+      },
+      {
+       "file": "departures",
+       "row": 150287,
+       "datetime": "2023-04-05T17:01:00",
+       "what": "Adoption",
+       "animal_type": "Dog",
+       "reason": "left_twice"
+      },
+      {
+       "file": "arrivals",
+       "row": 150725,
+       "datetime": "2023-05-01T13:03:00.000",
+       "what": "Owner Surrender",
+       "animal_type": "Dog",
+       "reason": null
+      },
+      {
+       "file": "departures",
+       "row": 152622,
+       "datetime": "2023-06-13T17:07:00",
+       "what": "Adoption",
+       "animal_type": "Dog",
+       "reason": null
+      },
+      {
+       "file": "arrivals",
+       "row": 156658,
+       "datetime": "2023-10-25T19:27:00.000",
+       "what": "Public Assist",
+       "animal_type": "Dog",
+       "reason": null
+      },
+      {
+       "file": "departures",
+       "row": 157071,
+       "datetime": "2023-11-03T17:06:00",
+       "what": "Return to Owner",
+       "animal_type": "Dog",
+       "reason": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "reason": "left_twice",
+   "rows": 60,
+   "examples": [
+    {
+     "file": "departures",
+     "row": 144027,
+     "animal_id": "A860875",
+     "history": [
+      {
+       "file": "arrivals",
+       "row": 141541,
+       "datetime": "2022-07-05T11:26:00.000",
+       "what": "Stray",
+       "animal_type": "Cat",
+       "reason": "arrived_twice"
+      },
+      {
+       "file": "arrivals",
+       "row": 141542,
+       "datetime": "2022-07-05T11:26:00.000",
+       "what": "Owner Surrender",
+       "animal_type": "Cat",
+       "reason": null
+      },
+      {
+       "file": "departures",
+       "row": 100581,
+       "datetime": "2022-07-28T00:00:00-05:00",
+       "what": "Adoption",
+       "animal_type": "Cat",
+       "reason": null
+      },
+      {
+       "file": "departures",
+       "row": 144027,
+       "datetime": "2022-08-26T16:39:00",
+       "what": "Adoption",
+       "animal_type": "Cat",
+       "reason": "left_twice"
+      }
+     ]
+    },
+    {
+     "file": "departures",
+     "row": 14682,
+     "animal_id": "A681446",
+     "history": [
+      {
+       "file": "arrivals",
+       "row": 12537,
+       "datetime": "2014-06-16T16:38:00.000",
+       "what": "Wildlife",
+       "animal_type": "Other",
+       "reason": null
+      },
+      {
+       "file": "arrivals",
+       "row": 12538,
+       "datetime": "2014-06-16T16:38:00.000",
+       "what": "Wildlife",
+       "animal_type": "Other",
+       "reason": "repeated"
+      },
+      {
+       "file": "departures",
+       "row": 14681,
+       "datetime": "2014-06-16T17:12:00",
+       "what": "Euthanasia",
+       "animal_type": "Other",
+       "reason": null
+      },
+      {
+       "file": "departures",
+       "row": 14682,
+       "datetime": "2014-06-16T17:14:00",
+       "what": "Euthanasia",
+       "animal_type": "Other",
+       "reason": "left_twice"
+      }
+     ]
+    },
+    {
+     "file": "departures",
+     "row": 23861,
+     "animal_id": "A692189",
+     "history": [
+      {
+       "file": "arrivals",
+       "row": 20904,
+       "datetime": "2014-11-16T09:21:00.000",
+       "what": "Stray",
+       "animal_type": "Cat",
+       "reason": "arrived_twice"
+      },
+      {
+       "file": "arrivals",
+       "row": 21090,
+       "datetime": "2014-11-20T12:37:00.000",
+       "what": "Stray",
+       "animal_type": "Cat",
+       "reason": null
+      },
+      {
+       "file": "departures",
+       "row": 23572,
+       "datetime": "2014-11-21T10:42:00",
+       "what": "Transfer",
+       "animal_type": "Cat",
+       "reason": null
+      },
+      {
+       "file": "departures",
+       "row": 23861,
+       "datetime": "2014-11-25T18:41:00",
+       "what": "Transfer",
+       "animal_type": "Cat",
+       "reason": "left_twice"
+      },
+      {
+       "file": "arrivals",
+       "row": 29204,
+       "datetime": "2015-05-19T12:20:00.000",
+       "what": "Stray",
+       "animal_type": "Cat",
+       "reason": null
+      },
+      {
+       "file": "departures",
+       "row": 31510,
+       "datetime": "2015-05-20T09:00:00",
+       "what": "Transfer",
+       "animal_type": "Cat",
+       "reason": null
+      }
+     ]
+    },
+    {
+     "file": "departures",
+     "row": 131057,
+     "animal_id": "A814983",
+     "history": [
+      {
+       "file": "arrivals",
+       "row": 127106,
+       "datetime": "2021-06-08T15:37:00.000",
+       "what": "Stray",
+       "animal_type": "Dog",
+       "reason": null
+      },
+      {
+       "file": "arrivals",
+       "row": 127107,
+       "datetime": "2021-06-08T15:37:00.000",
+       "what": "Stray",
+       "animal_type": "Dog",
+       "reason": "repeated"
+      },
+      {
+       "file": "departures",
+       "row": 127940,
+       "datetime": "2021-06-08T16:24:00",
+       "what": "Transfer",
+       "animal_type": "Dog",
+       "reason": null
+      },
+      {
+       "file": "departures",
+       "row": 131057,
+       "datetime": "2021-08-22T16:13:00",
+       "what": "Adoption",
+       "animal_type": "Dog",
+       "reason": "left_twice"
+      }
+     ]
+    },
+    {
+     "file": "departures",
+     "row": 44690,
+     "animal_id": "A718879",
+     "history": [
+      {
+       "file": "arrivals",
+       "row": 41849,
+       "datetime": "2016-01-08T17:26:00.000",
+       "what": "Stray",
+       "animal_type": "Cat",
+       "reason": "arrived_twice"
+      },
+      {
+       "file": "arrivals",
+       "row": 42275,
+       "datetime": "2016-01-18T16:43:00.000",
+       "what": "Stray",
+       "animal_type": "Cat",
+       "reason": null
+      },
+      {
+       "file": "departures",
+       "row": 44481,
+       "datetime": "2016-01-20T18:57:00",
+       "what": "Transfer",
+       "animal_type": "Cat",
+       "reason": null
+      },
+      {
+       "file": "departures",
+       "row": 44690,
+       "datetime": "2016-01-26T19:22:19",
+       "what": "Transfer",
+       "animal_type": "Cat",
+       "reason": "left_twice"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "reason": "arrived_twice",
+   "rows": 39,
+   "examples": [
+    {
+     "file": "arrivals",
+     "row": 167347,
+     "animal_id": "A913328",
+     "history": [
+      {
+       "file": "departures",
+       "row": 167359,
+       "datetime": "2024-09-28T10:09:00",
+       "what": null,
+       "animal_type": "Dog",
+       "reason": "no_arrival"
+      },
+      {
+       "file": "arrivals",
+       "row": 167347,
+       "datetime": "2024-09-28T11:51:00.000",
+       "what": "Stray",
+       "animal_type": "Dog",
+       "reason": "arrived_twice"
+      },
+      {
+       "file": "arrivals",
+       "row": 167355,
+       "datetime": "2024-09-28T16:11:00.000",
+       "what": "Stray",
+       "animal_type": "Dog",
+       "reason": null
+      },
+      {
+       "file": "departures",
+       "row": 167873,
+       "datetime": "2024-10-14T18:49:00",
+       "what": "Adoption",
+       "animal_type": "Dog",
+       "reason": null
+      }
+     ]
+    },
+    {
+     "file": "arrivals",
+     "row": 12066,
+     "animal_id": "A680834",
+     "history": [
+      {
+       "file": "arrivals",
+       "row": 12066,
+       "datetime": "2014-06-08T15:02:00.000",
+       "what": "Stray",
+       "animal_type": "Cat",
+       "reason": "arrived_twice"
+      },
+      {
+       "file": "arrivals",
+       "row": 12256,
+       "datetime": "2014-06-12T07:31:00.000",
+       "what": "Stray",
+       "animal_type": "Cat",
+       "reason": null
+      },
+      {
+       "file": "departures",
+       "row": 14449,
+       "datetime": "2014-06-13T08:00:00",
+       "what": "Transfer",
+       "animal_type": "Cat",
+       "reason": null
+      },
+      {
+       "file": "departures",
+       "row": 14487,
+       "datetime": "2014-06-13T18:48:29",
+       "what": "Transfer",
+       "animal_type": "Cat",
+       "reason": "left_twice"
+      }
+     ]
+    },
+    {
+     "file": "arrivals",
+     "row": 90711,
+     "animal_id": "A753148",
+     "history": [
+      {
+       "file": "arrivals",
+       "row": 68299,
+       "datetime": "2017-07-02T13:05:00.000",
+       "what": "Stray",
+       "animal_type": "Cat",
+       "reason": null
+      },
+      {
+       "file": "departures",
+       "row": 69116,
+       "datetime": "2017-07-06T08:46:00",
+       "what": "Return to Owner",
+       "animal_type": "Cat",
+       "reason": null
+      },
+      {
+       "file": "arrivals",
+       "row": 69278,
+       "datetime": "2017-07-20T12:56:00.000",
+       "what": "Stray",
+       "animal_type": "Cat",
+       "reason": null
+      },
+      {
+       "file": "departures",
+       "row": 70000,
+       "datetime": "2017-07-24T13:13:00",
+       "what": "Return to Owner",
+       "animal_type": "Cat",
+       "reason": null
+      },
+      {
+       "file": "departures",
+       "row": 90727,
+       "datetime": "2018-10-18T11:26:00",
+       "what": "Return to Owner",
+       "animal_type": "Cat",
+       "reason": "left_twice"
+      },
+      {
+       "file": "arrivals",
+       "row": 90711,
+       "datetime": "2018-10-18T18:52:00.000",
+       "what": "Stray",
+       "animal_type": "Cat",
+       "reason": "arrived_twice"
+      },
+      {
+       "file": "arrivals",
+       "row": 104035,
+       "datetime": "2019-07-09T17:06:00.000",
+       "what": "Owner Surrender",
+       "animal_type": "Cat",
+       "reason": null
+      },
+      {
+       "file": "departures",
+       "row": 104775,
+       "datetime": "2019-07-10T12:13:00",
+       "what": "Transfer",
+       "animal_type": "Cat",
+       "reason": null
+      }
+     ]
+    },
+    {
+     "file": "arrivals",
+     "row": 96240,
+     "animal_id": "A789980",
+     "history": [
+      {
+       "file": "arrivals",
+       "row": 96240,
+       "datetime": "2019-03-02T16:23:00.000",
+       "what": "Stray",
+       "animal_type": "Cat",
+       "reason": "arrived_twice"
+      },
+      {
+       "file": "arrivals",
+       "row": 96391,
+       "datetime": "2019-03-05T17:42:00.000",
+       "what": "Stray",
+       "animal_type": "Cat",
+       "reason": null
+      },
+      {
+       "file": "departures",
+       "row": 96511,
+       "datetime": "2019-03-05T19:07:00",
+       "what": "Transfer",
+       "animal_type": "Cat",
+       "reason": null
+      },
+      {
+       "file": "departures",
+       "row": 96691,
+       "datetime": "2019-03-09T16:10:00",
+       "what": "Adoption",
+       "animal_type": "Cat",
+       "reason": "left_twice"
+      }
+     ]
+    },
+    {
+     "file": "arrivals",
+     "row": 39849,
+     "animal_id": "A716277",
+     "history": [
+      {
+       "file": "arrivals",
+       "row": 39849,
+       "datetime": "2015-11-17T16:11:00.000",
+       "what": "Stray",
+       "animal_type": "Cat",
+       "reason": "arrived_twice"
+      },
+      {
+       "file": "arrivals",
+       "row": 40002,
+       "datetime": "2015-11-21T11:25:00.000",
+       "what": "Stray",
+       "animal_type": "Cat",
+       "reason": null
+      },
+      {
+       "file": "departures",
+       "row": 41875,
+       "datetime": "2015-11-21T19:35:10",
+       "what": "Transfer",
+       "animal_type": "Cat",
+       "reason": null
+      },
+      {
+       "file": "departures",
+       "row": 42062,
+       "datetime": "2015-11-25T19:32:01",
+       "what": "Transfer",
+       "animal_type": "Cat",
+       "reason": "left_twice"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
