@@ -1,0 +1,7 @@
+{
+  "$schema": "https://unpkg.com/wrangler/config-schema.json",
+  "name": "tailcount",
+  "compatibility_date": "2026-12-01",
+  "assets": { "directory": "./web" },
+  "routes": [{ "pattern": "tailcount.agespinoza.com", "custom_domain": true }],
+}
